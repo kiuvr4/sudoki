@@ -19,4 +19,4 @@ APK dibuat otomatis oleh GitHub Actions (`.github/workflows/build-apk.yml`) seti
 - `app/src/main/java/com/sudoki/app/MainActivity.java`: WebView yang menampilkan game
 - `keystore/sudoki.keystore`: kunci tanda tangan APK (sengaja publik, password `android`) supaya update bisa dipasang di atas versi lama
 
-Font: Playfair Display, Quicksand, Dancing Script (SIL Open Font License).
+Font: Playfair Display, Quicksand (SIL Open Font License).
