@@ -1,0 +1,39 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.sudoki.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.sudoki.app'
+        minSdk 21
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        // Kunci tetap (bukan rahasia) agar update APK bisa dipasang di atas versi lama.
+        shared {
+            storeFile rootProject.file('keystore/sudoki.keystore')
+            storePassword 'android'
+            keyAlias 'sudoki'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        debug { signingConfig signingConfigs.shared }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.shared
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
